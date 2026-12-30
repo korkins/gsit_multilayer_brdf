@@ -2,59 +2,61 @@
 
 ## Overview
 
-This repository provides a Python implementation of the **Gauss–Seidel Iterative Technique (GSIT)** for solving the scalar radiative transfer equation in a vertically inhomogeneous (multilayer) atmospheres over BRDFs. The code computes radiation intensity fields throughout the atmosphere, including internal levels.
+This repository provides a Python implementation of the **Gauss–Seidel Iterative Technique (GSIT)** for solving the scalar radiative transfer equation in a vertically inhomogeneous (multilayer) atmosphere over BRDF. The code computes radiation intensity fields throughout the atmosphere, including internal levels.
 
 ---
 
 ## Brief Instructions
 
-In `main_gsit.py`, **line 14**, select `run_single_scattering = False` (default option), and in **line 13** select one of four benchmark test cases:
+In `main_gsit.py`, set `run_single_scattering = False` (default option) on **line 14**, and select one of the six benchmark test cases on **line 13**:
 
 ### Case 1 — Pure Rayleigh atmosphere
 
-* **TOA**:  emax = 0.06 %, eavr = 0.02 %
-* **15km**: emax = 0.20 %, eavr = 0.06 %
-* **1km**:  emax = 0.24 %, eavr = 0.07 %
-* **BOA**:  emax = 0.05 %, eavr = 0.02 %
+* **TOA**: emax = 0.06 %, eavr = 0.02 %
+* **H15**: emax = 0.20 %, eavr = 0.06 %
+* **H01**: emax = 0.24 %, eavr = 0.07 %
+* **BOA**: emax = 0.05 %, eavr = 0.02 %
 
 ### Case 2 — Rayleigh atmosphere with gas absorption
 
-* **TOA**:  emax = 0.04 %, eavr = 0.01 %
-* **15km**: emax = 0.05 %, eavr = 0.02 %
-* **1km**:  emax = 0.10 %, eavr = 0.01 %
-* **BOA**:  emax = 0.04 %, eavr = 0.01 %
+* **TOA**: emax = 0.04 %, eavr = 0.01 %
+* **H15**: emax = 0.05 %, eavr = 0.02 %
+* **H01**: emax = 0.10 %, eavr = 0.01 %
+* **BOA**: emax = 0.04 %, eavr = 0.01 %
 
 ### Case 3 — Rayleigh + gas absorption + aerosol (dust)
 
-* **TOA**:  emax = 0.05 %, eavr = 0.01 %
-* **15km**: emax = 0.10 %, eavr = 0.02 %
-* **1km**:  emax = 0.26 %, eavr = 0.05 %
-* **BOA**:  emax = 0.42 %, eavr = 0.06 %
+* **TOA**: emax = 0.05 %, eavr = 0.01 %
+* **H15**: emax = 0.10 %, eavr = 0.02 %
+* **H01**: emax = 0.26 %, eavr = 0.05 %
+* **BOA**: emax = 0.42 %, eavr = 0.06 %
 
 ### Case 4 — Case 3 + Lambertian surface
 
-* **TOA**:  emax = 0.06 %, eavr = 0.01 %
-* **15km**: emax = 0.09 %, eavr = 0.02 %
-* **1km**:  emax = 0.19 %, eavr = 0.03 %
-* **BOA**:  emax = 0.34 %, eavr = 0.03 %
+* **TOA**: emax = 0.06 %, eavr = 0.01 %
+* **H15**: emax = 0.09 %, eavr = 0.02 %
+* **H01**: emax = 0.19 %, eavr = 0.03 %
+* **BOA**: emax = 0.34 %, eavr = 0.03 %
 
 ### Case 5 — Case 3 + RTLS
 
-* **TOA**:  emax = 0.04 %, eavr = 0.01 %
-* **15km**: emax = 0.10 %, eavr = 0.02 %
-* **1km**:  emax = 0.17 %, eavr = 0.03 %
-* **BOA**:  emax = 0.32 %, eavr = 0.04 %
+* **TOA**: emax = 0.04 %, eavr = 0.01 %
+* **H15**: emax = 0.10 %, eavr = 0.02 %
+* **H01**: emax = 0.17 %, eavr = 0.03 %
+* **BOA**: emax = 0.32 %, eavr = 0.04 %
 
 ### Case 6 — Case 3 + Ocean
 
-* **TOA**:  emax = 0.05 %, eavr = 0.01 %
-* **15km**: emax = 0.10 %, eavr = 0.02 %
-* **1km**:  emax = 0.23 %, eavr = 0.05 %
-* **BOA**:  emax = 0.52 %, eavr = 0.09 %
+* **TOA**: emax = 0.05 %, eavr = 0.01 %
+* **H15**: emax = 0.10 %, eavr = 0.02 %
+* **H01**: emax = 0.23 %, eavr = 0.05 %
+* **BOA**: emax = 0.52 %, eavr = 0.09 %
 ---
 
 ## Benchmark Notes
 
+* TOA, H15, H01, and BOA: top of atmosphere, 15 and 1 km above the bottom of atmosphere.
+* Here, emax and eavr denote the maximum and average relative deviations
 * Errors are computed against the Monte Carlo model **MYSTIC** (part of libRadtran: https://www.libradtran.org).
 * Errors are computed using default accuracy parameters: in `main_gsit.py` see `if case_id` (line 55); in the Reference paper (below) see Table 3B. 
 * Cases 1–3 correspond to benchmark cases B1–B3 from the IPRT intercomparison (https://www.meteo.physik.uni-muenchen.de/~iprt/doku.php?id=intercomparisons:intercomparisons).
@@ -90,7 +92,7 @@ main_gsit (LOC: not counted)
                         |
                         +-split_optical_tau (19)
                         |
-         { begin of the Fourier m-loop }
+      { beginning of the Fourier m-loop }
                         |
                         +-surface_brdf_m (17)
                         |
@@ -135,20 +137,11 @@ The submitted version is available in the `manuscript` folder in the root direct
 
 ---
 
-## Notes
-
-* TOA: Top of Atmosphere
-
-* BOA: Bottom of Atmosphere
-
-* The code is designed for clarity and prototyping, with structure suitable for later translation to C/Fortran if needed.
+## Errata, Modifications, Notes:
+1) The code is designed for clarity and prototyping, with structure suitable for later translation to C/Fortran if needed.
 
 ---
 
-## Errata and Modifications:
-
----
-
-## Acknowledgements:
+## Acknowledgments:
 
 * ChatGPT helped create this README file
