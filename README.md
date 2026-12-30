@@ -131,6 +131,7 @@ The theoretical background for the GSIT method (single-layer formulation) is des
 
 * Korkin S, Sayer AM, Ibrahim A, Kramarova N, and Lyapustin A, A Practical Guide to Writing a Radiative Transfer Code: Multilayer Atmosphere over BRDFs,
 _Computer Physics Communications_, Vol: TBD, 2027. https://doi.org/10.1016/j.cpc.2027.TBD.
+The submitted version is available in the `manuscript` folder in the root directory.
 
 ---
 
