@@ -56,7 +56,7 @@ In `main_gsit.py`, **line 14**, select `run_single_scattering = False` (default 
 ## Benchmark Notes
 
 * Errors are computed against the Monte Carlo model **MYSTIC** (part of libRadtran: https://www.libradtran.org).
-* Errors are computed using default accuracy parameters; in `main_gsit.py` see 'if case_id' clause in line 55; or see Table 3B in the Reference paper (below)
+* Errors are computed using default accuracy parameters: in `main_gsit.py` see `if case_id' (line 55); in the Reference paper (below) see Table 3B. 
 * Cases 1–3 correspond to benchmark cases B1–B3 from the IPRT intercomparison (https://www.meteo.physik.uni-muenchen.de/~iprt/doku.php?id=intercomparisons:intercomparisons).
 * Cases 4-6 use the three-component atmosphere from Case 3 (new Monte Carlo results).
 * The original IPRT benchmark includes polarization; here, Monte Carlo simulations were performed with **polarization disabled**.
