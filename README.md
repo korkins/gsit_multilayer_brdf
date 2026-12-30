@@ -143,6 +143,12 @@ The submitted version is available in the `manuscript` folder in the root direct
 
 * The code is designed for clarity and prototyping, with structure suitable for later translation to C/Fortran if needed.
 
-* Thanks to ChatGPT for help with creating this README file
+---
+
+## Errata and Modifications:
 
 ---
+
+## Acknowledgements:
+
+* ChatGPT helped create this README file
