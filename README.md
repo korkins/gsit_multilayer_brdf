@@ -1,4 +1,4 @@
-# GSIT Radiative Transfer Code
+# Tutorial Radiative Transfer Code GSIT for Multilayer Atmospheres over BRDFs
 
 ## Overview
 
