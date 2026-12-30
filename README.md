@@ -10,21 +10,21 @@ This repository provides a Python implementation of the **Gauss–Seidel Iterati
 
 In `main_gsit.py`, set `run_single_scattering = False` (default option) on **line 14**, and select one of the six benchmark test cases on **line 13**:
 
-### Case 1 — Pure Rayleigh atmosphere
+### Case 1 — Rayleigh atmosphere
 
 * **TOA**: emax = 0.06 %, eavr = 0.02 %
 * **H15**: emax = 0.20 %, eavr = 0.06 %
 * **H01**: emax = 0.24 %, eavr = 0.07 %
 * **BOA**: emax = 0.05 %, eavr = 0.02 %
 
-### Case 2 — Rayleigh atmosphere with gas absorption
+### Case 2 — Rayleigh + Gas absorption
 
 * **TOA**: emax = 0.04 %, eavr = 0.01 %
 * **H15**: emax = 0.05 %, eavr = 0.02 %
 * **H01**: emax = 0.10 %, eavr = 0.01 %
 * **BOA**: emax = 0.04 %, eavr = 0.01 %
 
-### Case 3 — Rayleigh + gas absorption + aerosol (dust)
+### Case 3 — Rayleigh + Gas absorption + Aerosol (dust)
 
 * **TOA**: emax = 0.05 %, eavr = 0.01 %
 * **H15**: emax = 0.10 %, eavr = 0.02 %
@@ -45,7 +45,7 @@ In `main_gsit.py`, set `run_single_scattering = False` (default option) on **lin
 * **H01**: emax = 0.17 %, eavr = 0.03 %
 * **BOA**: emax = 0.32 %, eavr = 0.04 %
 
-### Case 6 — Case 3 + Ocean
+### Case 6 — Case 3 + Ocean (default option to run)
 
 * **TOA**: emax = 0.05 %, eavr = 0.01 %
 * **H15**: emax = 0.10 %, eavr = 0.02 %
@@ -138,7 +138,8 @@ The submitted version is available in the `manuscript` folder in the root direct
 ---
 
 ## Errata, Modifications, Notes:
-1) The code is designed for clarity and prototyping, with structure suitable for later translation to C/Fortran if needed.
+1) The package (code + benchmark *.txt files) was developed on Windows
+2) The code is designed for clarity and prototyping, with structure suitable for later translation to C/Fortran if needed.
 
 ---
 
