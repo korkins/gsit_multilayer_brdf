@@ -132,12 +132,21 @@ main_gsit (LOC: not counted)
 The theoretical background for the GSIT method (single-layer formulation) is described in:
 
 * Korkin S, Sayer AM, Ibrahim A, Kramarova N, and Lyapustin A, A Practical Guide to Writing a Radiative Transfer Code: Multilayer Atmosphere over BRDFs,
-_Computer Physics Communications_, Vol: TBD, 2027. https://doi.org/10.1016/j.cpc.2027.TBD.
+_Computer Physics Communications_, Vol: TBD, 2027.
+https://doi.org/10.1016/j.cpc.2027.TBD.
 The submitted version is available in the `manuscript` folder in the root directory.
+
+*The theoretical background for the GSIT method (single-layer formulation) is described in:
+Korkin S, Sayer AM, Ibrahim A, and Lyapustin A, A Practical Guide to Writing a Radiative Transfer Code,
+_Computer Physics Communications_, 271: 108198, 2022.
+https://doi.org/10.1016/j.cpc.2027.108198.
+https://github.com/korkins/gsit
+
+
 
 ---
 
-## Errata, Modifications, Notes:
+## Errata, Modifications, and Notes:
 1) The package (code + benchmark *.txt files) was developed on Windows
 2) The code is designed for clarity and prototyping, with structure suitable for later translation to C/Fortran if needed.
 
