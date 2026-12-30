@@ -55,8 +55,8 @@ In `main_gsit.py`, set `run_single_scattering = False` (default option) on **lin
 
 ## Benchmark Notes
 
-* TOA, H15, H01, and BOA: top of atmosphere, 15 and 1 km above the bottom of atmosphere.
-* Here, emax and eavr denote the maximum and average relative deviations
+* TOA, H15, H01, and BOA: top of atmosphere, 15 and 1 km above the atmosphere bottom, and bottom of atmosphere, respectively.
+* Here, emax and eavr denote the maximum and average relative deviations.
 * Errors are computed against the Monte Carlo model **MYSTIC** (part of libRadtran: https://www.libradtran.org).
 * Errors are computed using default accuracy parameters: in `main_gsit.py` see `if case_id` (line 55); in the Reference paper (below) see Table 3B. 
 * Cases 1–3 correspond to benchmark cases B1–B3 from the IPRT intercomparison (https://www.meteo.physik.uni-muenchen.de/~iprt/doku.php?id=intercomparisons:intercomparisons).
@@ -136,13 +136,11 @@ _Computer Physics Communications_, Vol: TBD, 2027.
 https://doi.org/10.1016/j.cpc.2027.TBD.
 The submitted version is available in the `manuscript` folder in the root directory.
 
-*The theoretical background for the GSIT method (single-layer formulation) is described in:
+* The theoretical background for the GSIT method (single-layer formulation) is described in:
 Korkin S, Sayer AM, Ibrahim A, and Lyapustin A, A Practical Guide to Writing a Radiative Transfer Code,
 _Computer Physics Communications_, 271: 108198, 2022.
 https://doi.org/10.1016/j.cpc.2027.108198.
 https://github.com/korkins/gsit
-
-
 
 ---
 
