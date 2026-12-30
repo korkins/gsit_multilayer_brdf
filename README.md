@@ -31,21 +31,21 @@ In `main_gsit.py`, **line 14**, select `run_single_scattering = False` (default 
 * **1km**:  emax = 0.26 %, eavr = 0.05 %
 * **BOA**:  emax = 0.42 %, eavr = 0.06 %
 
-### Case 4 — Case 3 + Lambertian surface (albedo = 0.3)
+### Case 4 — Case 3 + Lambertian surface
 
 * **TOA**:  emax = 0.06 %, eavr = 0.01 %
 * **15km**: emax = 0.09 %, eavr = 0.02 %
 * **1km**:  emax = 0.19 %, eavr = 0.03 %
 * **BOA**:  emax = 0.34 %, eavr = 0.03 %
 
-### Case 5 — Case 3 + Lambertian surface (albedo = 0.3)
+### Case 5 — Case 3 + RTLS
 
 * **TOA**:  emax = 0.04 %, eavr = 0.01 %
 * **15km**: emax = 0.10 %, eavr = 0.02 %
 * **1km**:  emax = 0.17 %, eavr = 0.03 %
 * **BOA**:  emax = 0.32 %, eavr = 0.04 %
 
-### Case 6 — Case 3 + Lambertian surface (albedo = 0.3)
+### Case 6 — Case 3 + Ocean
 
 * **TOA**:  emax = 0.05 %, eavr = 0.01 %
 * **15km**: emax = 0.10 %, eavr = 0.02 %
